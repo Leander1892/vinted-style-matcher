@@ -2309,3 +2309,4 @@
 {"timestamp":"2026-12-18T07:41:49.680Z","httpStatus":200,"blocked":false,"itemLinksFound":155,"note":"ok"}
 {"timestamp":"2026-12-18T14:38:05.501Z","httpStatus":403,"blocked":true,"itemLinksFound":0,"note":"suspected block (title: \"Nur einen Moment…\")"}
 {"timestamp":"2026-12-18T19:15:15.233Z","httpStatus":403,"blocked":true,"itemLinksFound":0,"note":"suspected block (title: \"Nur einen Moment…\")"}
+{"timestamp":"2026-12-18T22:51:05.848Z","httpStatus":403,"blocked":true,"itemLinksFound":0,"note":"suspected block (title: \"Nur einen Moment…\")"}

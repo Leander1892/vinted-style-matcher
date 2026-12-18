@@ -2307,3 +2307,4 @@
 {"timestamp":"2026-12-17T22:52:15.054Z","httpStatus":200,"blocked":false,"itemLinksFound":156,"note":"ok"}
 {"timestamp":"2026-12-18T01:55:00.648Z","httpStatus":200,"blocked":false,"itemLinksFound":156,"note":"ok"}
 {"timestamp":"2026-12-18T07:41:49.680Z","httpStatus":200,"blocked":false,"itemLinksFound":155,"note":"ok"}
+{"timestamp":"2026-12-18T14:38:05.501Z","httpStatus":403,"blocked":true,"itemLinksFound":0,"note":"suspected block (title: \"Nur einen Moment…\")"}
